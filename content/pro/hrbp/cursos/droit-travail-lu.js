@@ -100,7 +100,7 @@ LUX.registerProCourse({
       blocks: [
         { type: 'intro', textPt: 'Três perguntas que o HRBP ouve toda semana: **quantas horas** posso pedir, **quantos dias de férias** a pessoa tem e **quanto** é o mínimo que a empresa pode pagar.' },
         { type: 'rules', items: [
-          { title: 'Horas de trabalho', textPt: 'Duração normal: **8 horas por dia** e **40 horas por semana**. Com horas extras, o limite absoluto é de **10 horas por dia** e **48 horas por semana**. As horas extras (*heures supplémentaires*) são, em regra, compensadas com **descanso de 1h30 por hora extra**; se não for possível, são **pagas com acréscimo de 40%**. Muitas empresas usam um **plano de organização do trabalho** (**POT**, *plan d\'organisation du travail*) ou horário flexível, que distribuem as horas num período de referência.',
+          { title: 'Horas de trabalho', textPt: 'Duração normal: **8 horas por dia** e **40 horas por semana**. Com horas extras, o limite absoluto é de **10 horas por dia** e **48 horas por semana**. As horas extras (*heures supplémentaires*) são, em regra, compensadas com **descanso de 1h30 por hora extra**; se não for possível, são **pagas com acréscimo de 40%** (140% da hora normal, valor isento de imposto e de quase todas as contribuições). Muitas empresas usam um **plano de organização do trabalho** (**POT**, *plan d\'organisation du travail*) ou horário flexível, que distribuem as horas num período de referência.',
             examples: [{ fr: 'La durée normale de travail est de quarante heures par semaine.', pt: 'A duração normal do trabalho é de quarenta horas por semana.' }] },
           { title: 'Férias: 26 dias úteis', textPt: 'Todo empregado tem **26 dias úteis** (*jours ouvrables*) de férias pagas por ano, ou seja, **2,17 dias por mês** de trabalho. Pode começar a tirá-las depois de **3 meses** sem interrupção (antes, só se o empregador aceitar). Em regra, são tiradas **no mesmo ano**; podem passar para **até 31 de março** do ano seguinte quando o serviço impediu (ou depois de licença maternidade, parental ou doença). Ficar **doente nas férias**: com atestado (em até 3 dias úteis, se estiver em Luxemburgo), os dias de doença **não contam** como férias.',
             examples: [{ fr: 'Chaque salarié a vingt-six jours de congé par an.', pt: 'Cada empregado tem vinte e seis dias de férias por ano.' }] },
@@ -150,7 +150,9 @@ LUX.registerProCourse({
           { title: 'Proteção contra a dispensa: 26 semanas', textPt: 'Se cumpriu as duas obrigações, o empregado fica **protegido** durante a incapacidade, **até 26 semanas** desde o início: o empregador **não pode** dispensá-lo com aviso prévio, nem convocá-lo para a entrevista prévia, nem dispensá-lo por uma falta anterior. **Atenção:** uma carta de dispensa recebida **antes** de o empregador saber da doença continua válida.',
             examples: [{ fr: 'Pendant la maladie, le salarié est protégé contre le licenciement.', pt: 'Durante a doença, o empregado está protegido contra a dispensa.' }] },
           { title: 'Quem paga o salário', textPt: 'O **empregador continua pagando** o salário até o **fim do mês em que cai o 77º dia** de incapacidade (contado em um período de referência de 18 meses). A partir do mês seguinte, quem paga é a **CNS**. A *Mutualité des employeurs* reembolsa ao empregador **80%** desse custo. O empregador declara os períodos de doença **todo mês à CCSS**.',
-            examples: [{ fr: "L'employeur continue à payer le salaire.", pt: 'O empregador continua pagando o salário.' }] }
+            examples: [{ fr: "L'employeur continue à payer le salaire.", pt: 'O empregador continua pagando o salário.' }] },
+          { title: 'Doença muito longa: o fim automático do contrato', textPt: 'O contrato **termina automaticamente** (*cessation de plein droit*) quando o empregado esgota o direito à indenização de doença: **78 semanas** de incapacidade num período de **104 semanas** (2 anos). Todas as licenças médicas se somam, mesmo as curtas. Antes de chegar lá, o caminho é a **realocação** (*reclassement*), explicada na Parte 2.',
+            examples: [{ fr: 'Le contrat de travail cesse de plein droit.', pt: 'O contrato de trabalho termina automaticamente.' }] }
         ] },
         { type: 'table', sections: [
           { title: 'Termos do módulo', items: [
@@ -163,7 +165,8 @@ LUX.registerProCourse({
         { type: 'links', items: [
           { to: 'https://guichet.public.lu/fr/entreprises/ressources-humaines/sante/incapacite-travail/certificat-medical.html', label: 'guichet.lu — atestado médico e proteção' },
           { to: 'https://guichet.public.lu/fr/entreprises/ressources-humaines/sante/incapacite-travail/continuation-salaire.html', label: 'guichet.lu — manutenção do salário' },
-          { to: 'https://cns.public.lu', label: 'CNS — Caisse nationale de santé' }
+          { to: 'https://cns.public.lu', label: 'CNS — Caisse nationale de santé' },
+          { to: 'https://www.csl.lu/fr/vos-droits/salaries/maladie/', label: 'CSL — doença: obrigações e proteção' }
         ] }
       ],
       exercises: [

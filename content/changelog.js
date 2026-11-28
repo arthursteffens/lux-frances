@@ -1,6 +1,7 @@
 /* Histórico de versões (mais recente primeiro). Gerado por tools/release.js — não edite à mão.
    Usado na página Novidades: mostra o que mudou desde a última versão que a pessoa viu neste aparelho. */
 LUX.changelog = [
+  {"build":"20261128-1656-7d408a7","date":"2026-11-28T19:56:56.344Z","notes":"Curso de direito do trabalho conferido nos guias da CSL: novo limite da cláusula de não concorrência (67.641,71 €), multas do assédio moral, licenças de força maior e de cuidador, maternidade, proteções na dispensa, 13º, doença longa, modelos oficiais de cartas e o Master em RH do LLLC."},
   {"build":"20261127-2129-acf264d","date":"2026-11-28T00:29:03.514Z","notes":"Barra lateral: Curso se expande em níveis (A1 a C2), unidades e lições, com a nota de cada lição. Gerais em ordem do mais simples ao mais complexo."},
   {"build":"20261127-2052-0d7c8dc","date":"2026-11-27T23:52:40.356Z","notes":"Novo nível A1 para quem nunca estudou francês: 30 lições com pronúncia aproximada, tradução dos textos e das falas, e teste de nível. Escolha do ponto de partida (A1 ou A2) no perfil. Mais listas com um item por linha."},
   {"build":"20261127-1934-e0df6d8","date":"2026-11-27T22:34:39.883Z","notes":"Regras e explicações em lista: cada item numa linha, com o item principal em destaque (ex.: é, è, ê no Alfabeto)"},

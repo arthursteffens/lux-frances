@@ -38,7 +38,12 @@ LUX.proManifest = {
       { title: 'Clé RH 2 : Appliquer le droit du travail luxembourgeois', provider: 'RH Expert (Differdange)',
         info: '15 h · 5 módulos de 3 h · FR, EN, DE ou LU · listado a €0 · certificado com prova', prereq: 'Para quem está há menos de 1 ano na função de RH',
         desc: 'Gestão do tempo de trabalho, folha de pagamento, saúde e segurança, trabalho com a delegação do pessoal, teletrabalho e destacamento. Formato para empresas: confirme se aceita inscrição individual.',
-        url: 'https://www.lifelong-learning.lu/formation/cle-rh-2-appliquer-le-droit-du-travail-luxembou/fr' }
+        url: 'https://www.lifelong-learning.lu/formation/cle-rh-2-appliquer-le-droit-du-travail-luxembou/fr' },
+      { title: 'Master Gestion des Ressources Humaines et Relations du Travail', provider: 'LLLC — Chambre des salariés, com a Université Paris-Panthéon-Assas (CIFFOP)',
+        info: '1,5 ano (229 h) · sextas e sábados, às vezes à noite · em Luxemburgo, em francês · cerca de €8.900 no total · próxima turma: setembro de 2027',
+        prereq: 'Bac+4 (M1), ou bac+2 com validação da experiência profissional; seleção por dossiê e entrevista',
+        desc: 'Mestrado (M2) para quem já trabalha com RH e quer uma visão estratégica: decisão em gestão de pessoas, diagnóstico da empresa, dispositivos de RH e relações do trabalho. Termina com uma dissertação. Pode ter ajuda financeira do empregador e do Estado.',
+        url: 'https://www.csl.lu/fr/lllc/formations-universitaires/masters/master-gestion-des-ressources-humaines-et-relations-du-travail/', tag: 'Diploma' }
     ],
     languages: [
       { id: 'fr', label: 'Français', flag: '🇫🇷', status: 'active', desc: 'Luxemburgo, França, Bélgica, Suíça e Québec.' },
