@@ -1,6 +1,6 @@
 {
   "version": "2.1.0-a1",
-  "build": "20261203-1438-bda15fe",
-  "date": "2026-12-03T17:38:07.325Z",
-  "notes": "Ditado: a pontuação não conta mais como erro (\"pas\" = \"pas,\"), e o erro só de acento aparece destacado, com o que você escreveu."
+  "build": "20261203-1609-e23cc80",
+  "date": "2026-12-03T19:09:22.703Z",
+  "notes": "Montar a frase: as palavras ficam no lugar ao clicar"
 }

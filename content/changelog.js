@@ -1,6 +1,7 @@
 /* Histórico de versões (mais recente primeiro). Gerado por tools/release.js — não edite à mão.
    Usado na página Novidades: mostra o que mudou desde a última versão que a pessoa viu neste aparelho. */
 LUX.changelog = [
+  {"build":"20261203-1609-e23cc80","date":"2026-12-03T19:09:22.703Z","notes":"Montar a frase: as palavras ficam no lugar ao clicar"},
   {"build":"20261203-1438-bda15fe","date":"2026-12-03T17:38:07.325Z","notes":"Ditado: a pontuação não conta mais como erro (\"pas\" = \"pas,\"), e o erro só de acento aparece destacado, com o que você escreveu."},
   {"build":"20261128-1656-7d408a7","date":"2026-11-28T19:56:56.344Z","notes":"Curso de direito do trabalho conferido nos guias da CSL: novo limite da cláusula de não concorrência (67.641,71 €), multas do assédio moral, licenças de força maior e de cuidador, maternidade, proteções na dispensa, 13º, doença longa, modelos oficiais de cartas e o Master em RH do LLLC."},
   {"build":"20261127-2129-acf264d","date":"2026-11-28T00:29:03.514Z","notes":"Barra lateral: Curso se expande em níveis (A1 a C2), unidades e lições, com a nota de cada lição. Gerais em ordem do mais simples ao mais complexo."},

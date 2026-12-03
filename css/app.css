@@ -418,11 +418,12 @@ span.fr-text, .ex-prompt .fr-text, .tf-text .fr-text, .example .fr-text, .gen-fr
 .match-item[data-pair]::after { content: attr(data-pair); position: absolute; right: 8px; top: 50%; transform: translateY(-50%); background: var(--primary); color: var(--on-primary); border-radius: 999px; font-size: .72rem; padding: 0 7px; }
 .match-solution { padding-left: 18px; }
 .tokens { display: flex; flex-wrap: wrap; gap: 8px; min-height: 54px; padding: 10px; border-radius: 12px; margin-bottom: 10px; }
-.tokens.line { border: 2px dashed var(--border); background: var(--surface-2); }
+.tokens.line { display: flex; border: 2px dashed var(--border); background: var(--surface-2); }
 .tokens.line.ok { border-color: var(--ok); background: var(--ok-soft); }
 .tokens.line.bad { border-color: var(--bad); background: var(--bad-soft); }
 .token { font: 1rem var(--font-fr); padding: 6px 12px; border-radius: 10px; border: 1.5px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; min-height: 40px; }
 .token:hover { border-color: var(--primary); }
+.tokens.pool .token.used { visibility: visible; color: transparent; background: var(--surface-2); border-style: dashed; cursor: default; }
 .order-list { padding-left: 22px; margin: 0 0 12px; }
 .order-item { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 8px 6px 4px; border-radius: 10px; margin-bottom: 6px; background: var(--surface-2); }
 .order-item.ok { background: var(--ok-soft); }

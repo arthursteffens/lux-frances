@@ -5,7 +5,7 @@
 'use strict';
 
 // <release>
-const BUILD = '20261203-1438-bda15fe';
+const BUILD = '20261203-1609-e23cc80';
 const FILES = [
   './',
   'version.json',

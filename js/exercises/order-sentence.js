@@ -13,13 +13,25 @@
     line.appendChild(h('span', { class: 'placeholder muted' }, 'Clique nas palavras na ordem certa…'));
     var shuffled = U.shuffle(words.map(function (w, i) { return { w: w, i: i }; }));
     if (shuffled.map(function (x) { return x.w; }).join(' ') === ex.answer) shuffled.reverse();
+    // As palavras de baixo ficam sempre no mesmo lugar: ao usar uma, fica um espaço vazio no lugar dela
+    function refresh() {
+      var ph = line.querySelector('.placeholder'); if (ph) ph.style.display = line.querySelectorAll('.token').length ? 'none' : '';
+      check.disabled = pool.querySelectorAll('.token:not(.used)').length > 0;
+    }
     shuffled.forEach(function (t) {
       var b = h('button', { type: 'button', class: 'token', lang: 'fr' }, t.w);
       b.addEventListener('click', function () {
-        if (root.classList.contains('locked')) return;
-        if (b.parentNode === pool) line.appendChild(b); else pool.appendChild(b);
-        var ph = line.querySelector('.placeholder'); if (ph) ph.style.display = line.querySelectorAll('.token').length ? 'none' : '';
-        check.disabled = pool.querySelectorAll('.token').length > 0;
+        if (root.classList.contains('locked') || b.classList.contains('used')) return;
+        b.classList.add('used'); b.disabled = true; b.setAttribute('aria-hidden', 'true');
+        var c = h('button', { type: 'button', class: 'token', lang: 'fr' }, t.w);
+        c.addEventListener('click', function () {
+          if (root.classList.contains('locked')) return;
+          c.remove();
+          b.classList.remove('used'); b.disabled = false; b.removeAttribute('aria-hidden');
+          refresh();
+        });
+        line.appendChild(c);
+        refresh();
       });
       pool.appendChild(b);
     });
