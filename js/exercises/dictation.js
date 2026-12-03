@@ -22,17 +22,17 @@
       if (accentFull) {
         var acc = d.parts.filter(function (x) { return x.type === 'accent'; }).length;
         var okc = d.parts.filter(function (x) { return x.type === 'ok'; }).length;
-        var n = U.answerKey(ex.text).split(' ').length;
+        var n = d.n;
         score = (okc + acc) / Math.max(n, d.parts.filter(function (x) { return x.type !== 'missing'; }).length);
       }
       score = Math.round(score * 100) / 100;
       var html = '<div class="diff" lang="fr">' + d.parts.map(function (x) {
         if (x.type === 'ok') return '<span class="d-ok">' + U.esc(x.exp) + '</span>';
-        if (x.type === 'accent') return '<span class="d-accent" title="Você escreveu: ' + U.esc(x.got) + '">' + U.esc(x.exp) + '</span>';
+        if (x.type === 'accent') return '<span class="d-accent" title="Você escreveu: ' + U.esc(x.got) + '">' + U.esc(x.exp) + ' <small>(você: ' + U.esc(x.got) + ')</small></span>';
         if (x.type === 'missing') return '<span class="d-missing" title="Faltou">' + U.esc(x.exp) + '</span>';
         return '<span class="d-extra" title="A mais">' + U.esc(x.got) + '</span>';
       }).join(' ') + '</div>' +
-        '<p class="muted sm">verde = certo · amarelo = acento · vermelho = faltou · riscado = a mais</p>' +
+        '<p class="muted sm">verde = certo · contorno amarelo = só o acento · vermelho = palavra certa · riscado = o que você escreveu a mais. A pontuação não conta.</p>' +
         (d.perfect ? '' : '<p>Frase completa: <b lang="fr">' + U.esc(ex.text) + '</b></p>') + X.explain(ex);
       fbBox.appendChild(X.feedback(d.perfect || score >= 0.99 ? 'ok' : score >= 0.6 ? 'partial' : 'bad', html));
       ctx.finish(score, { given: inp.value });

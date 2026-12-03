@@ -273,9 +273,16 @@
   };
 
   /* diff palavra a palavra (LCS) — para o ditado */
+  /* A pontuação não conta no ditado: "pas," = "pas". As palavras são comparadas sem ela,
+     e a frase esperada é mostrada com a pontuação original. */
+  var PUNCT = /[.!?…;:,«»"“”()]/g;
   U.wordDiff = function (expected, given) {
-    var A = U.answerKey(expected).split(' '), B = U.answerKey(given).split(' ').filter(Boolean);
-    var origA = String(expected).replace(/[.!?…]+\s*$/, '').split(/\s+/);
+    var origA = [], A = [];
+    String(expected).replace(/\s+([?!:;»])/g, '$1').split(/\s+/).forEach(function (tok) {
+      var k = U.answerKey(tok).replace(PUNCT, '');
+      if (k) { origA.push(tok.replace(/[.!?…]+$/, function (m) { return /[?!]/.test(m) ? m : ''; })); A.push(k); }
+    });
+    var B = U.answerKey(given).replace(PUNCT, ' ').split(/\s+/).filter(Boolean);
     var n = A.length, m = B.length, dp = [];
     for (var i = 0; i <= n; i++) { dp.push(new Array(m + 1).fill(0)); }
     for (i = n - 1; i >= 0; i--) for (var j = m - 1; j >= 0; j--) {
@@ -292,7 +299,7 @@
     while (j < m) { out.push({ type: 'extra', got: B[j] }); j++; }
     var okCount = out.filter(function (o) { return o.type === 'ok'; }).length;
     var accCount = out.filter(function (o) { return o.type === 'accent'; }).length;
-    return { parts: out, score: n ? (okCount + accCount * 0.5) / Math.max(n, m) : 0, perfect: okCount === n && m === n };
+    return { parts: out, n: n, score: n ? (okCount + accCount * 0.5) / Math.max(n, m) : 0, perfect: okCount === n && m === n };
   };
   function sameWord(a, b) { return a === b || U.stripAccents(a) === U.stripAccents(b); }
 

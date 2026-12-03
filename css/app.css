@@ -434,7 +434,8 @@ span.fr-text, .ex-prompt .fr-text, .tf-text .fr-text, .example .fr-text, .gen-fr
 .diff { font: 1.08rem var(--font-fr); line-height: 2; }
 .diff span { padding: 1px 4px; border-radius: 5px; }
 .d-ok { background: var(--ok-soft); }
-.d-accent { background: var(--warn-soft); }
+.d-accent { background: var(--warn-soft); outline: 2px solid var(--warn); outline-offset: -2px; }
+.d-accent small { font: .75rem var(--font); color: var(--muted); }
 .d-missing { background: var(--bad-soft); color: var(--bad); font-weight: 650; }
 .d-extra { text-decoration: line-through; color: var(--muted); }
 .listen-count { margin-left: 4px; }
